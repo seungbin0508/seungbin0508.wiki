@@ -101,7 +101,7 @@ const result = await memberCollection.find(filter).toArray()
 result.length // must be number of documents
 ```
 
-This method seems straight forward and easy. However it would require unnecessary data going back and forth.
+This method seems straight forward and easy. However this approach is neither clear nor neat (has to use projection).
 
 ### Solution
 
