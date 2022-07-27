@@ -105,3 +105,27 @@ This method seems straight forward and easy. However this approach is neither cl
 
 ### Solution
 
+Use COLLECTION.count()
+```JavaScript
+export async function createMember(date, member) {
+    const baseMemberId = getBaseMemberId(date);
+    const memberCollection = db.collection("members");
+    const re = new RegExp("^" + "2208");
+    try {
+        const filter = {
+            _id: {
+                $regex: re
+            }
+        };
+        const count = await memberCollection.countDocuments(filter);
+
+        const {insertedId} = await memberCollection.insertOne({
+            ...member, _id: baseMemberId + count.toString().padStart(2, "0")
+        });
+
+        return insertedId;
+    } catch (e) {
+        return e;
+    }
+}
+```
