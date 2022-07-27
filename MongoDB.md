@@ -32,7 +32,7 @@
 When implementing user registration, I wanted to set _id of each user like YYMMNN where YYMM is the time when the user registers, and NN to be 2 digit number, starting with 00, which increases by each user registering on the same month.
 For example, first user who registers on July 2022 would get 220700 as _id. Then the second registered user would get 220701 and so on.
 
-### Trial 1
+### Approaches
 
 1. Use **Aggregation**.
 
@@ -93,3 +93,15 @@ export async function createMember(date, member) {
 ```
 
 The above failed due to MongoDB aggregation pipeline doesn't support 0 document count. [Stack Overflow](https://stackoverflow.com/questions/61047902/mongodb-aggregate-return-count-of-documents-or-0)
+
+2. Use find then count number of documents
+
+```JavaScript
+const result = await memberCollection.find(filter).toArray()
+result.length // must be number of documents
+```
+
+This method seems straight forward and easy. However it would require unnecessary data going back and forth.
+
+### Solution
+
