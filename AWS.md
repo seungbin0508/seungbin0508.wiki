@@ -25,6 +25,12 @@
 >
 > 한국 고객분들을 위해 온라인으로 진행되는 AWS Builders Korea Program을 통해 AWS 클라우드에 대한 새로운 지식을 접하고 업무와 사업에 응용할 수 있는 인사이트를 얻어가시길 바랍니다.
 
+- [**AWS**OME DAY](https://aws.amazon.com/ko/events/awsome-day/awsome-day-online/)
+
+> 클라우드 여정을 시작하기 위한 필수 교육
+> AWSome Day 온라인 컨퍼런스는 AWS 테크니컬 트레이너들이 진행하는 1일 무료 클라우드 교육 행사로 AWS 클라우드 개념, 핵심 AWS 서비스, 그리고 이러한 서비스를 통해 다양한 응용 분야 및 산업에서 혁신을 이루고 AWS 클라우드에서 성공을 가속화할 수 있는 방법을 소개해 드립니다.
+
+
 # Non-AWS
 
 ## [Serverless](https://www.serverless.com)
