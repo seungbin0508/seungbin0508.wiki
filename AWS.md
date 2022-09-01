@@ -1,9 +1,12 @@
 # EC2
 - [How to deploy Node.js application on AWS with Github](https://sumantmishra.medium.com/how-to-deploy-node-js-app-on-aws-with-github-db99758294f1)
 
-# References
+# Readings
+
+## 요즘IT
 
 - [AWS로 클라우드 시작하기](https://yozm.wishket.com/magazine/detail/1318/)
+- [개발자를 위한 AWS 클라우드 보안](https://yozm.wishket.com/magazine/detail/1629/)
 
 # Educations
 
