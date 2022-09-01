@@ -4,3 +4,9 @@
 # References
 
 - [AWS로 클라우드 시작하기](https://yozm.wishket.com/magazine/detail/1318/)
+
+# Non-AWS
+
+## Serverless
+
+All-in-one development solution for auto-scaling apps on AWS Lambda
