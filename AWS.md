@@ -11,6 +11,8 @@
 
 - [AWS Events and Web Seminars](https://aws.amazon.com/ko/events/?nc2=h_ql_ev_ev)
 
+> AWS는 온라인 및 오프라인 이벤트를 주최하여 클라우드 컴퓨팅 커뮤니티가 AWS 전문가와 공동 작업하고 학습할 수 있도록 하나로 연결해 줍니다.
+
 - [AWS Builders Korea Program](https://aws.amazon.com/ko/events/seminars/aws-builders/)
 
 > AWS Builders Korea Program을 소개합니다!
