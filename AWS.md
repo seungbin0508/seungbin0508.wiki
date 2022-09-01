@@ -5,6 +5,22 @@
 
 - [AWS로 클라우드 시작하기](https://yozm.wishket.com/magazine/detail/1318/)
 
+# Educations
+
+## Events
+
+- [AWS Builders Korea Program](https://aws.amazon.com/ko/events/seminars/aws-builders/)
+
+> AWS Builders Korea Program을 소개합니다!
+> AWS 에서는 클라우드에 관심이 있으신 한국 고객분들을 위해 클라우드 기초부터 기본, 심화 및 특집 과정을 제공합니다.
+>
+> 클라우드 서비스가 생소한 분들을 위한 기초 과정,
+> 클라우드 기본 서비스 교육이 필요하신 분들을 위한 기본 과정,
+> 더욱 다양한 서비스와 고급 사용법을 익히기 위한 심화 과정,
+> 고객 사례와 기업규모별, 특정 산업군 맞춤형 콘텐츠 등을 제공하는 특별 과정까지!
+>
+> 한국 고객분들을 위해 온라인으로 진행되는 AWS Builders Korea Program을 통해 AWS 클라우드에 대한 새로운 지식을 접하고 업무와 사업에 응용할 수 있는 인사이트를 얻어가시길 바랍니다.
+
 # Non-AWS
 
 ## [Serverless](https://www.serverless.com)
