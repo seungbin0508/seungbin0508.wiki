@@ -135,3 +135,6 @@ export async function createMember(date, member) {
 ## Cursor Based Pagination
 
 https://engage.so/blog/a-deep-dive-into-offset-and-cursor-based-pagination-in-mongodb/
+
+## [Atlas Autocomplete](https://www.mongodb.com/developer/products/atlas/building-autocomplete-form-element-atlas-search-javascript/)
+
