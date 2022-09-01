@@ -9,6 +9,8 @@
 
 ## Events
 
+- [AWS Events and Web Seminars](https://aws.amazon.com/ko/events/?nc2=h_ql_ev_ev)
+
 - [AWS Builders Korea Program](https://aws.amazon.com/ko/events/seminars/aws-builders/)
 
 > AWS Builders Korea Program을 소개합니다!
