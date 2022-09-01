@@ -7,6 +7,6 @@
 
 # Non-AWS
 
-## Serverless
+## [Serverless](https://www.serverless.com)
 
-All-in-one development solution for auto-scaling apps on AWS Lambda
+All-in-one development solution for auto-scaling apps on AWS Lambda 
