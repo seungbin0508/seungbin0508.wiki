@@ -9,6 +9,15 @@
 
 > Amazon Aurora(Aurora)는 MySQL 및 PostgreSQL과 호환되는 완전 관리형 관계형 데이터베이스 엔진입니다. MySQL 및 PostgreSQL이 이 고급 상용 데이터베이스의 속도와 안정성을 오픈 소스 데이터베이스의 단순성 및 비용 효율성과 어떻게 결합하는지 이미 알고 계실 것입니다. 오늘날 기존 MySQL 및 PostgreSQL 데이터베이스에 사용되는 코드, 도구 및 애플리케이션 모두 Aurora에서도 사용할 수 있습니다. 일부 워크로드의 경우 Aurora은 기존 애플리케이션을 거의 변경하지 않고도 MySQL의 처리량을 최대 5배, PostgreSQL의 처리량을 최대 3배 제공할 수 있습니다.
 
+## Step Functions
+
+[link](https://aws.amazon.com/ko/step-functions/)
+
+> AWS Step Functions는 개발자가 AWS 서비스를 사용하여 분산 애플리케이션을 구축하고, IT 및 비즈니스 프로세스를 자동화하며, 데이터 및 기계 학습 파이프라인을 구축할 수 있도록 지원하는 시각적 로우 코드 워크플로 서비스입니다. 워크플로는 실패, 재시도, 병렬화, 서비스 통합 및 관찰 가능성을 관리해 개발자가 고부가가치 비즈니스 로직에 집중할 수 있도록 합니다.
+
+![image](https://user-images.githubusercontent.com/24871719/187839981-e3e7f754-90f6-456b-a6f8-03d46682b796.png)
+
+
 # Readings
 
 ## 요즘IT
