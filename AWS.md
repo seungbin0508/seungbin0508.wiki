@@ -59,6 +59,10 @@
 > 클라우드 여정을 시작하기 위한 필수 교육
 > AWSome Day 온라인 컨퍼런스는 AWS 테크니컬 트레이너들이 진행하는 1일 무료 클라우드 교육 행사로 AWS 클라우드 개념, 핵심 AWS 서비스, 그리고 이러한 서비스를 통해 다양한 응용 분야 및 산업에서 혁신을 이루고 AWS 클라우드에서 성공을 가속화할 수 있는 방법을 소개해 드립니다.
 
+## Catalogs
+
+- [The AWS Step Functions Workshop
+](https://catalog.workshops.aws/stepfunctions/en-US)
 
 # Non-AWS
 
