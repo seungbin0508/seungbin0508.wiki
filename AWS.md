@@ -27,6 +27,10 @@
 
 ## [Dynamo](https://aws.amazon.com/ko/dynamodb/)
 
+## [Identity and Access Management(IAM)](https://aws.amazon.com/ko/iam/)
+
+- [IAM 이란 무엇입니까?](https://docs.aws.amazon.com/ko_kr/IAM/latest/UserGuide/introduction.html)
+
 # Readings
 
 ## 요즘IT
