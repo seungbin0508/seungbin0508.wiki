@@ -31,6 +31,13 @@
 
 - [IAM 이란 무엇입니까?](https://docs.aws.amazon.com/ko_kr/IAM/latest/UserGuide/introduction.html)
 
+## [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk/)
+
+- [AWS Elastic Beanstalk란 무엇입니까?](https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/Welcome.html)
+
+## [Secrets Manager](https://aws.amazon.com/ko/secrets-manager/)
+
+- [AWS Secrets Manager란 무엇입니까?](https://docs.aws.amazon.com/ko_kr/secretsmanager/latest/userguide/intro.html)
 # Readings
 
 ## 요즘IT
