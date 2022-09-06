@@ -96,8 +96,18 @@ The interactive productivity booster for the AWS CLI
 - [The AWS Step Functions Workshop
 ](https://catalog.workshops.aws/stepfunctions/en-US)
 
-# Non-AWS
+# Related Technologies
 
 ## [Serverless](https://www.serverless.com)
 
-All-in-one development solution for auto-scaling apps on AWS Lambda 
+>All-in-one development solution for auto-scaling apps on AWS Lambda 
+
+## [Terraform](https://www.terraform.io/)
+
+>Terraform codifies cloud APIs into declarative configuration files.
+
+- [젯브레인 IDE로 쾌적한 테라폼 코딩 환경 구축](https://www.44bits.io/ko/post/what-is-the-best-editor-that-supports-terraform)
+
+
+
+
