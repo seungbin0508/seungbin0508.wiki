@@ -45,6 +45,18 @@
 - [AWS로 클라우드 시작하기](https://yozm.wishket.com/magazine/detail/1318/)
 - [개발자를 위한 AWS 클라우드 보안](https://yozm.wishket.com/magazine/detail/1629/)
 
+# AWS CLI
+
+## [aws-shell](https://github.com/awslabs/aws-shell)
+
+The interactive productivity booster for the AWS CLI
+
+- Autocomplete for aws cli
+
+
+
+
+
 # Educations
 
 ## Events
