@@ -53,7 +53,11 @@ The interactive productivity booster for the AWS CLI
 
 - Autocomplete for aws cli
 
+## Miscellaneous
 
+- List of all profiles
+
+`aws configure list-profile`
 
 
 
