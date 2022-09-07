@@ -64,7 +64,7 @@ The interactive productivity booster for the AWS CLI
 
 - List of all profiles
 
-`aws configure list-profile`
+`aws configure list-profiles`
 
 
 
