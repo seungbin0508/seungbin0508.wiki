@@ -138,3 +138,9 @@ https://engage.so/blog/a-deep-dive-into-offset-and-cursor-based-pagination-in-mo
 
 ## [Atlas Autocomplete](https://www.mongodb.com/developer/products/atlas/building-autocomplete-form-element-atlas-search-javascript/)
 
+## [Views](https://www.mongodb.com/docs/manual/core/views/)
+
+>A MongoDB view is a read-only queryable object whose contents are defined by an aggregation pipeline on other collections or views.
+>
+>MongoDB does not persist the view contents to disk. A view's content is computed on-demand when a client queries the view.
+
