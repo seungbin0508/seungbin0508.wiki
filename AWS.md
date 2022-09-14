@@ -55,10 +55,6 @@ The interactive productivity booster for the AWS CLI
 
 # Related Technologies
 
-## [Serverless](https://www.serverless.com)
-
->All-in-one development solution for auto-scaling apps on AWS Lambda 
-
 ## [Terraform](https://www.terraform.io/)
 
 >Terraform codifies cloud APIs into declarative configuration files.
