@@ -1,15 +1,5 @@
 # Services
 
-## Step Functions
-
-[link](https://aws.amazon.com/ko/step-functions/)
-
-> AWS Step Functions는 개발자가 AWS 서비스를 사용하여 분산 애플리케이션을 구축하고, IT 및 비즈니스 프로세스를 자동화하며, 데이터 및 기계 학습 파이프라인을 구축할 수 있도록 지원하는 시각적 로우 코드 워크플로 서비스입니다. 워크플로는 실패, 재시도, 병렬화, 서비스 통합 및 관찰 가능성을 관리해 개발자가 고부가가치 비즈니스 로직에 집중할 수 있도록 합니다.
-
-![image](https://user-images.githubusercontent.com/24871719/187839981-e3e7f754-90f6-456b-a6f8-03d46682b796.png)
-
-- [The AWS Step Functions Workshop](https://catalog.workshops.aws/stepfunctions/en-US)
-
 ## [Textract](https://aws.amazon.com/ko/textract/)
 
 >Amazon Textract는 스캔한 문서에서 텍스트, 필기 및 데이터를 자동으로 추출하는 기계 학습(ML) 서비스입니다. 단순한 광학 문자 인식(OCR) 이상으로 양식 및 표의 데이터를 식별하고 이해하며 추출합니다. 오늘날 많은 회사에서 PDF, 이미지, 표 및 양식과 같은 스캔 문서에서 또는 수동 구성이 필요한 간단한 OCR 소프트웨어(양식이 변경되면 종종 업데이트해야 함)를 통해 데이터를 수동으로 추출합니다. 이렇게 비용이 많이 드는 수동 프로세스를 해결하기 위해 Textract는 기계 학습을 사용하여 모든 유형의 문서를 즉시 읽고 처리함으로써 수동 작업 없이도 텍스트, 필기, 테이블 및 기타 데이터를 정확하게 추출합니다. 따라서 대출 처리 자동화든, 인보이스와 영수증에서 정보 추출이든 관계없이 신속하게 문서 처리를 자동화하고 추출된 정보에 대해 조치를 취할 수 있습니다. Textract는 몇 시간, 며칠이 아닌 단 몇 분 만에 데이터를 추출할 수 있습니다. 또한 Amazon Augmented AI로 사람의 검토를 추가하여 모델을 감독하고 민감한 데이터를 확인할 수 있습니다.
