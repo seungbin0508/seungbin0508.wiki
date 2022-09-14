@@ -1,8 +1,5 @@
 # Services
 
-## EC2
-- [How to deploy Node.js application on AWS with Github](https://sumantmishra.medium.com/how-to-deploy-node-js-app-on-aws-with-github-db99758294f1)
-
 ## Amazon Aurora
 
 - [Amazon Aurora이란 무엇인가요?](https://docs.aws.amazon.com/ko_kr/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html)
