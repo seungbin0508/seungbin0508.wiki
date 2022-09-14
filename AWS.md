@@ -1,9 +1,5 @@
 # Services
 
-## [Identity and Access Management(IAM)](https://aws.amazon.com/ko/iam/)
-
-- [IAM 이란 무엇입니까?](https://docs.aws.amazon.com/ko_kr/IAM/latest/UserGuide/introduction.html)
-
 ## [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk/)
 
 - [AWS Elastic Beanstalk란 무엇입니까?](https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/Welcome.html)
