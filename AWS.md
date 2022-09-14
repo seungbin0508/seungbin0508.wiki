@@ -55,16 +55,6 @@ The interactive productivity booster for the AWS CLI
 
 # Related Technologies
 
-## [Terraform](https://www.terraform.io/)
-
->Terraform codifies cloud APIs into declarative configuration files.
-
-- [젯브레인 IDE로 쾌적한 테라폼 코딩 환경 구축](https://www.44bits.io/ko/post/what-is-the-best-editor-that-supports-terraform)
-
-- Configure AWS SSO named profile
-
-`aws configure sso`
-
 # Terminologies
 
 - ARNs (Amazon Resource Names)
