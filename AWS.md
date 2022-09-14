@@ -13,11 +13,3 @@ The interactive productivity booster for the AWS CLI
 
 - Autocomplete for aws cli
 
-# Educations
-
-## Catalogs
-
-- [The AWS Step Functions Workshop
-](https://catalog.workshops.aws/stepfunctions/en-US)
-
-
