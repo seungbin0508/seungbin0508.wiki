@@ -20,13 +20,4 @@ The interactive productivity booster for the AWS CLI
 - [The AWS Step Functions Workshop
 ](https://catalog.workshops.aws/stepfunctions/en-US)
 
-# Related Technologies
-
-# Terminologies
-
-- ARNs (Amazon Resource Names)
-
->Amazon Resource Names (ARNs) uniquely identify AWS resources. We require an ARN when you need to specify a resource unambiguously across all of AWS, such as in IAM policies, Amazon Relational Database Service (Amazon RDS) tags, and API calls.
-
-
 
